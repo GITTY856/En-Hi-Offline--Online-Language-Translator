@@ -1,0 +1,8 @@
+model/
+my_hi_translator/
+__pycache__/
+*.pt
+*.pkl
+*.bin
+.env
+venv/
